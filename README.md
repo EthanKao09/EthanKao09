@@ -1,35 +1,27 @@
-# Hi, I'm Ethan Kao 👋
+## Ethan Kao
 
-**Master's student in Computer Engineering** focused on **machine learning, AI and data analysis**.
-I build end-to-end ML projects: cleaning messy real-world data, training and evaluating models, and turning results into dashboards people can use.
+I'm a master's student in Computer Engineering, mostly working on machine learning, AI and data analysis. I like projects where the data is messy and the answer isn't obvious until you dig in.
 
-📫 [LinkedIn](https://www.linkedin.com/in/ethan-kao-061aba302) · ✉️ [ethankao09@gmail.com](mailto:ethankao09@gmail.com)
+LinkedIn: [ethan-kao-061aba302](https://www.linkedin.com/in/ethan-kao-061aba302) | Email: ethankao09@gmail.com
 
----
+### Projects I'd start with
 
-## 🔭 Featured projects
+- [Lane direction classifier](https://github.com/EthanKao09/ECE-5554-Computer-Vision): ResNet-18 based model that tells whether a road is straight or curving from one dashcam frame. 87% accuracy on the TuSimple test split. (PyTorch)
+- [Strawberry detection](https://github.com/EthanKao09/ECE-5806-Graduate-Design-Project): trained YOLO-NAS to find strawberries in field photos, best run hit 0.69 mAP@0.5. (SuperGradients, PyTorch)
+- [Snow and cancelled flights](https://github.com/EthanKao09/CS-5764-Data-Visualization): team D3 site built on 21.6M US flights joined with NOAA weather. Snowy months mostly show up as cancellations, not delays.
+- [Credit card fraud detection](https://github.com/EthanKao09/Credit-Card-Fraud-Detection): Random Forest with SMOTE on a very imbalanced dataset, plus a Power BI dashboard. 0.89 precision on fraud.
+- [Applied ML coursework](https://github.com/EthanKao09/ECE-5464-Apps-of-Machine-Learning): decision trees, KNN, regression, MLPs and k-means on real datasets.
+- [EDF scheduling in FreeRTOS](https://github.com/EthanKao09/ECE-5550-Real-Time-Operating-System): added earliest-deadline-first scheduling to FreeRTOS and compared it with RM and DM.
 
-| Project | What it is | Tech |
-|---|---|---|
-| [**Lane Direction Classifier**](https://github.com/EthanKao09/ECE-5554-Computer-Vision) | LaneNet-style CNN that classifies road lanes as straight or curved from dashcam images. **87% test accuracy** on the TuSimple dataset. | PyTorch, ResNet-18, OpenCV |
-| [**Strawberry Detection (YOLO-NAS)**](https://github.com/EthanKao09/ECE-5806-Graduate-Design-Project) | Object detector that finds strawberries in field images, trained from annotated data, with a results dashboard. **mAP@0.50 of 0.69**, recall 0.92. | YOLO-NAS, SuperGradients, Python |
-| [**Snow & Cancelled Flights Dashboard**](https://github.com/EthanKao09/CS-5764-Data-Visualization) | Interactive D3 site analyzing **21.6M US flights** against NOAA weather (2022–2024): snowier months mean more cancellations, not just delays. | D3.js, pandas, GitHub Pages |
-| [**Credit Card Fraud Detection**](https://github.com/EthanKao09/Credit-Card-Fraud-Detection) | Random Forest + SMOTE model on 259K transactions with an interactive fraud dashboard. **0.89 precision** on the rare fraud class. | scikit-learn, SMOTE, Power BI |
-| [**Applied ML Toolkit**](https://github.com/EthanKao09/ECE-5464-Apps-of-Machine-Learning) | Decision trees, KNN, regression, neural networks and clustering on real datasets: hospital readmission, MLB salaries, census income. | scikit-learn, pandas, Tableau |
-| [**EDF vs RM vs DM Scheduling in FreeRTOS**](https://github.com/EthanKao09/ECE-5550-Real-Time-Operating-System) | Implemented Earliest-Deadline-First in FreeRTOS and benchmarked it against Rate- and Deadline-Monotonic scheduling. | C/C++, FreeRTOS, Arduino |
+### Tools I use
 
-## 🛠️ Skills
+Python, PyTorch, scikit-learn, pandas, NumPy, Matplotlib, D3.js, Power BI, Tableau, C/C++, Java, JavaScript, FreeRTOS, Arduino, ESP32, Git
 
-**Languages:** Python · C / C++ · Java · JavaScript · HTML/CSS
-**ML & AI:** PyTorch · scikit-learn · YOLO-NAS · CNNs · decision trees · KNN · neural networks · K-means · reinforcement learning
-**Data:** pandas · NumPy · Matplotlib · D3.js · Power BI · Tableau · Excel
-**Systems:** FreeRTOS · Arduino · ESP32 · Git
+### Other stuff
 
-## 📚 More coursework
-
-[Human–AV driving as a game (game theory)](https://github.com/EthanKao09/ECE-5644-Game-Theory-for-Comm-Networks) ·
-[Advanced ML](https://github.com/EthanKao09/ECE-5424-Advanced-Machine-Learning) ·
-[Information Security](https://github.com/EthanKao09/ECE-5560-Fundamentals-of-Info-Security) ·
-[Power Electronics for the Future Grid](https://github.com/EthanKao09/ECE-5294-PE-Sys-for-Future-Grid) ·
-[Java data structures](https://github.com/EthanKao09/Java-Code) ·
-[ESP32 Low-Energy Camera](https://github.com/EthanKao09/Low-Energy-Camera-Project)
+[Game theory for human vs. self-driving car interaction](https://github.com/EthanKao09/ECE-5644-Game-Theory-for-Comm-Networks),
+[advanced ML term paper](https://github.com/EthanKao09/ECE-5424-Advanced-Machine-Learning),
+[crypto labs](https://github.com/EthanKao09/ECE-5560-Fundamentals-of-Info-Security),
+[power electronics](https://github.com/EthanKao09/ECE-5294-PE-Sys-for-Future-Grid),
+[Java data structures](https://github.com/EthanKao09/Java-Code),
+[ESP32 camera](https://github.com/EthanKao09/Low-Energy-Camera-Project)
