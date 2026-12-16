@@ -7,7 +7,7 @@ LinkedIn: [ethan-kao-061aba302](https://www.linkedin.com/in/ethan-kao-061aba302)
 ### Projects I'd start with
 
 - [Lane direction classifier](https://github.com/EthanKao09/lane-direction-classifier): ResNet-18 based model that tells whether a road is straight or curving from one dashcam frame. 87% accuracy on the TuSimple test split. (PyTorch)
-- [Strawberry detection and yield drone](https://github.com/EthanKao09/strawberry-detection-yolo-nas): trained YOLO-NAS to find strawberries in field photos (best run 0.69 mAP@0.5), plus a team capstone where a small Crazyflie drone photographs the plants and a CNN estimates how many strawberries there are. (SuperGradients, PyTorch, Crazyflie)
+- [Strawberry detection and yield drone](https://github.com/EthanKao09/strawberry-detection-yolo-nas): trained YOLO-NAS to find strawberries in field photos (best run 0.69 mAP@0.5), plus a team capstone where a small Crazyflie drone photographs the plants and a CNN, trained on synthetic drone images, estimates how many strawberries there are. (SuperGradients, PyTorch, Crazyflie)
 - [Snow and cancelled flights](https://github.com/EthanKao09/flight-delays-weather-dashboard): team D3 site built on 21.6M US flights joined with NOAA weather. Snowy months mostly show up as cancellations, not delays.
 - [Credit card fraud detection](https://github.com/EthanKao09/ML-Credit-Card-Fraud-Detection): Random Forest with SMOTE on a very imbalanced dataset, plus a Power BI dashboard. 0.89 precision on fraud.
 - [Applied ML coursework](https://github.com/EthanKao09/ECE-5464-Apps-of-Machine-Learning): decision trees, KNN, regression, MLPs and k-means on real datasets.
